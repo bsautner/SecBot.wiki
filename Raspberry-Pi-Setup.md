@@ -13,5 +13,7 @@ diskutil eject /dev/disk3
 
 Boot the pi and change your password: `passwd`
 
+Install git and ssh so we can disconnect the monitor and work over ssh and run the rest of the setup script https://github.com/bsautner/SecBot/tree/main/scripts
+
 
 

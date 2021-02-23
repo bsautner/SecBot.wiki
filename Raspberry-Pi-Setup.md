@@ -10,3 +10,6 @@ diskutil unmountDisk /dev/diskN
 sudo dd if=2021-01-11-raspios-buster-armhf-lite.img of=/dev/disk3 bs=32m
 diskutil eject /dev/disk3
 ```
+
+Boot the pi and change your password: 
+
